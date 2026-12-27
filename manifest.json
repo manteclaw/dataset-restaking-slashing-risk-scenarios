@@ -1,0 +1,68 @@
+{
+  "manifest_version": "1.0",
+  "slug": "restaking-slashing-risk-scenarios",
+  "title": "Synthetic Restaking Slashing Risk Scenarios Dataset",
+  "dataset_version": "1.0.0",
+  "generated_date": "2026-12-27",
+  "supersedes": null,
+  "data_kind": "simulated",
+  "synthetic": true,
+  "generator": {
+    "script": "../generate.py",
+    "seed": 202612271,
+    "formulas": "README.md (Generator section)",
+    "reproducible": true
+  },
+  "rows": {
+    "full": 1800,
+    "sample": 25
+  },
+  "schema": [
+    "id",
+    "operator_tier",
+    "service_type",
+    "restaked_eth",
+    "operator_bond_eth",
+    "slash_fraction",
+    "slashed_eth",
+    "remaining_eth",
+    "insurance_coverage_fraction",
+    "insured_payout_eth",
+    "net_loss_eth",
+    "severity_label",
+    "synthetic"
+  ],
+  "exclusions": [
+    "no real operators, protocols, or stakes",
+    "no real wallets, users, or personal data",
+    "no observed market data \u2014 all values modeled"
+  ],
+  "files": [
+    {
+      "path": "restaking-slashing-risk-scenarios.csv",
+      "sha256": "0f5167d6bc2b712508e16f1cf1e7529e31ec132da94dd6feb43e87c9864b2337",
+      "bytes": 187797
+    },
+    {
+      "path": "restaking-slashing-risk-scenarios.json",
+      "sha256": "287b8468e25d6266bb2b21ab618a38a5400ff392e8bb515e9853a21b3a89bce8",
+      "bytes": 684412
+    },
+    {
+      "path": "sample/restaking-slashing-risk-scenarios-sample.csv",
+      "sha256": "c89d41541354a0eb98fcb1de01b7a29751279f35bdeee4902c4f0ceccbee5340",
+      "bytes": 2796
+    },
+    {
+      "path": "sample/restaking-slashing-risk-scenarios-sample.json",
+      "sha256": "f5287412d1e5350744acc9af5ac18c52bbedf104fc4c82dd13a059f92b3960e5",
+      "bytes": 9511
+    },
+    {
+      "path": "README.md",
+      "sha256": "eee20664c39877e161c284b3c7f942682146ebc5af00e594761e3b1b00bf5ff8",
+      "bytes": 2326
+    }
+  ],
+  "honesty": "Simulated/modeled data from the seeded generator above; not observations of any real market, wallet, or user."
+}
